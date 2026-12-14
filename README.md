@@ -23,6 +23,7 @@ well as AccessibilityNodeInfo objects
 
 ## Tools
 
+- [EAA WCAG Action](https://github.com/limbslayer5/eaa-wcag-action) - Zero-dependency MIT Node.js CLI and GitHub Action checking HTML builds and live URLs against 14 deterministic WCAG 2.2 AA and EU EAA rules with SARIF output.
 - [WAVE](https://wave.webaim.org/) - WAVE is a suite of evaluation tools that helps authors make their web content more accessible to individuals with disabilities.
 
 ## Plugins
