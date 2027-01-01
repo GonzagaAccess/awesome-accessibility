@@ -13,6 +13,7 @@ Mobilizamos organizações, profissionais e pessoas com deficiência por meio de
 
 - [axe](https://www.deque.com/axe/) - Testing you front-end based on accessibility.
 - [vue-a11y](https://vue-a11y.com/) - Vue.js community project to improve web accessibility.
+- [Design Context](https://neocortexai.in/design-context) - Chrome extension to inspect live web pages locally and extract WCAG contrast ratios, typography scales, and design tokens.
 
 ## Frameworks
 
